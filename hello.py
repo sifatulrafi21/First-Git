@@ -1,0 +1,1 @@
+print("hello world, It's my first git repo")
